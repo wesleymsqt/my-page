@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfólio · wesleymsqt</title>
+    <meta name="description" content="Portfólio pessoal: projetos, experimentos em WebGL e um pouco sobre mim." />
+    <meta name="theme-color" content="#120d16" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23120d16'/%3E%3Crect x='7' y='8' width='18' height='13' rx='2' fill='%23e9dcc4'/%3E%3Crect x='10' y='11' width='12' height='7' fill='%2318331f'/%3E%3Crect x='9' y='23' width='14' height='2' fill='%23e9dcc4'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <a class="skip" href="#trabalhos">Pular para os projetos</a>
+
+    <header class="nav">
+      <a class="nav__logo" href="#topo" data-handle></a>
+      <nav class="nav__links" aria-label="Principal">
+        <a href="#topo">Início</a>
+        <a href="#trabalhos">Projetos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a class="nav__cta" data-mail>Fale comigo</a>
+    </header>
+
+    <main>
+      <!-- HERO: fundo shader de fumaça + computador retrô 3D -->
+      <section class="hero" id="topo">
+        <canvas class="hero__canvas" aria-hidden="true"></canvas>
+        <div class="hero__content">
+          <p class="eyebrow" data-role></p>
+          <h1 class="hero__title" data-hero-title></h1>
+          <p class="hero__hint"><span data-hero-hint></span> <span class="arrow" aria-hidden="true">↓</span></p>
+        </div>
+      </section>
+
+      <!-- PROJETOS: carrossel curvo de filme, controlado pelo scroll -->
+      <section class="work" id="trabalhos" aria-label="Projetos">
+        <div class="work__sticky">
+          <canvas class="work__canvas" aria-hidden="true"></canvas>
+          <div class="work__head">
+            <h2 class="work__title" data-work-title>Projetos</h2>
+            <p class="work__meta" data-work-meta></p>
+          </div>
+          <div class="work__controls">
+            <button class="round-btn" data-prev aria-label="Projeto anterior">←</button>
+            <div class="work__dots" data-dots role="tablist" aria-label="Escolher projeto"></div>
+            <button class="round-btn" data-next aria-label="Próximo projeto">→</button>
+          </div>
+          <!-- Lista acessível (e fallback sem WebGL) -->
+          <ol class="work__list" data-work-list></ol>
+        </div>
+      </section>
+
+      <!-- SOBRE -->
+      <section class="about" id="sobre">
+        <div class="stripes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="about__grid">
+          <div class="about__text">
+            <p class="eyebrow eyebrow--dark">Sobre mim</p>
+            <h2 class="about__title">Oi, eu sou <em data-name></em>.</h2>
+            <div data-about></div>
+            <ul class="skills" data-skills aria-label="Habilidades"></ul>
+          </div>
+          <figure class="polaroid">
+            <div class="polaroid__photo">
+              <!-- [EDITAR] troque por <img src="me.jpg" alt="..."> -->
+              <span>sua foto aqui</span>
+            </div>
+            <figcaption data-location></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- CONTATO: linhas onduladas em shader -->
+      <section class="contact" id="contato">
+        <canvas class="contact__canvas" aria-hidden="true"></canvas>
+        <div class="contact__inner">
+          <p class="eyebrow">Contato</p>
+          <h2 class="contact__title">Bora construir<br /><em>alguma coisa?</em></h2>
+          <a class="contact__mail" data-mail data-mail-text></a>
+          <ul class="contact__socials" data-socials></ul>
+        </div>
+        <footer class="footer">
+          <span>© <span data-year></span> <span data-name></span></span>
+          <span>Feito com three.js</span>
+        </footer>
+      </section>
+    </main>
+
+    <div class="grain" aria-hidden="true"></div>
+    <div class="vignette" aria-hidden="true"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
