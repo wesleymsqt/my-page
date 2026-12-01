@@ -30,6 +30,23 @@ export const profile = {
 // image: arquivo dentro de public/ (ex.: 'projects/meu-app.jpg', proporção ~16:10).
 // Sem image, o site gera um cartaz automático com o título e a cor.
 export const projects = [
+  // Capacita FullStack — https://github.com/wesleymsqt/capacita-FullStack
+  {
+    title: 'Miyabi Sushi',
+    year: '2025',
+    tags: ['Full stack', 'React', 'Express', 'Prisma'],
+    url: 'https://github.com/wesleymsqt/capacita-FullStack/tree/main/sushi-restaurant-js',
+    image: 'projects/sushi-restaurant.jpg',
+    color: '#c92a2a',
+  },
+  {
+    title: 'Café do Amanhã',
+    year: '2025',
+    tags: ['Front-end', 'React', 'Bootstrap'],
+    url: 'https://github.com/wesleymsqt/capacita-FullStack/tree/main/coffee-code-js',
+    image: 'projects/cafe-do-amanha.jpg',
+    color: '#4a86e8',
+  },
   {
     title: 'Projeto Um', // [EDITAR]
     year: '2026',
