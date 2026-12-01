@@ -1,28 +1,46 @@
 // ─────────────────────────────────────────────────────────────
 //  CONTEÚDO DO SITE — edite só este arquivo para trocar textos,
-//  projetos e links. Tudo marcado com [EDITAR] é placeholder.
+//  projetos e links.
 // ─────────────────────────────────────────────────────────────
 
 export const profile = {
-  name: 'Seu Nome', // [EDITAR]
+  name: 'Wesley Mesquita',
   handle: 'wesleymsqt',
-  role: 'Desenvolvedor criativo', // [EDITAR]
+  role: 'Engenheiro de Computação · Mestrando em Ciência de Dados',
   heroTitle: ['Código, pixels', 'e um pouco de', 'nostalgia.'],
   heroHint: 'Role para ver os projetos',
-  location: 'Brasil', // [EDITAR]
-  email: 'voce@exemplo.com', // [EDITAR]
+  location: 'Ceará, Brasil',
+  email: 'wesleymsqt@alu.ufc.br',
   // Texto curto que aparece na tela do computador retrô do hero
-  terminal: ['> ola, mundo', '> carregando portfolio...', '> 100% OK', '> role para baixo_'],
+  terminal: ['> ola, sou o Wesley', '> eng. computacao @UFC', '> mestrando em dados', '> role para baixo_'],
   about: [
-    // [EDITAR] Um parágrafo por item
-    'Sou desenvolvedor e gosto de construir interfaces que parecem vivas: animações, WebGL e detalhes que fazem a pessoa parar e explorar.',
-    'Aqui vai um resumo da sua trajetória, o que você estuda agora e o tipo de projeto que quer fazer a seguir.',
+    'Sou Engenheiro de Computação pela UFC e hoje faço mestrado em Engenharia Elétrica e de Computação, com pesquisa em Ciência de Dados.',
+    'Construo plataformas web full stack (Next.js, Laravel, APIs REST, Docker) e ferramentas movidas a LLMs locais.',
+    'Agora estou desenvolvendo o SARA, um conjunto de ferramentas que automatiza revisões sistemáticas da literatura com LLMs locais (Ollama) e OCR local. Tenho trabalho publicado na Revista Brasileira de Informática na Educação (RBIE, 2026).',
   ],
-  skills: ['JavaScript', 'TypeScript', 'React', 'three.js', 'GLSL', 'Node.js'], // [EDITAR]
+  skills: [
+    'JavaScript',
+    'TypeScript',
+    'React',
+    'Next.js',
+    'React Native',
+    'three.js',
+    'Node.js',
+    'Laravel',
+    'PHP',
+    'Java',
+    'C',
+    'Python',
+    'Ollama',
+    'PostgreSQL',
+    'MySQL',
+    'Docker',
+    'Git',
+  ],
   socials: [
     { label: 'GitHub', url: 'https://github.com/wesleymsqt' },
-    { label: 'LinkedIn', url: '#' }, // [EDITAR]
-    { label: 'Instagram', url: '#' }, // [EDITAR]
+    { label: 'LinkedIn', url: 'https://www.linkedin.com/in/wesleymsqt' },
+    { label: 'Lattes', url: 'https://lattes.cnpq.br/4872224612084655' },
   ],
 }
 
@@ -30,22 +48,25 @@ export const profile = {
 // image: arquivo dentro de public/ (ex.: 'projects/meu-app.jpg', proporção ~16:10).
 // Sem image, o site gera um cartaz automático com o título e a cor.
 export const projects = [
+  // janelAI — editais de pós, bolsas e seleções garimpados com IA
   {
-    title: 'Projeto Um', // [EDITAR]
+    title: 'janelAI',
     year: '2026',
-    tags: ['Web', 'three.js'],
-    url: 'https://github.com/wesleymsqt',
-    image: null,
-    color: '#d9480f',
+    tags: ['Web', 'JavaScript', 'IA', 'Google Sheets'],
+    url: 'https://wesleymsqt.github.io/project-janelAI/',
+    image: 'projects/janelai.jpg',
+    color: '#2f6b3a',
   },
+  // The Blog — blog com painel admin em Next.js
   {
-    title: 'Projeto Dois',
+    title: 'The Blog',
     year: '2026',
-    tags: ['App', 'React'],
-    url: '#',
-    image: null,
-    color: '#1971c2',
+    tags: ['Full stack', 'Next.js', 'TypeScript', 'Drizzle'],
+    url: 'https://github.com/wesleymsqt/project-blog',
+    image: 'projects/the-blog.jpg',
+    color: '#1e293b',
   },
+  // Capacita FullStack — https://github.com/wesleymsqt/capacita-FullStack
   {
     title: 'Miyabi Sushi',
     year: '2025',
