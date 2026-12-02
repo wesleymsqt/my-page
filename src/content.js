@@ -1,28 +1,46 @@
 // ─────────────────────────────────────────────────────────────
 //  CONTEÚDO DO SITE — edite só este arquivo para trocar textos,
-//  projetos e links. Tudo marcado com [EDITAR] é placeholder.
+//  projetos e links.
 // ─────────────────────────────────────────────────────────────
 
 export const profile = {
-  name: 'Seu Nome', // [EDITAR]
+  name: 'Wesley Mesquita',
   handle: 'wesleymsqt',
-  role: 'Desenvolvedor criativo', // [EDITAR]
+  role: 'Engenheiro de Computação · Mestrando em Ciência de Dados',
   heroTitle: ['Código, pixels', 'e um pouco de', 'nostalgia.'],
   heroHint: 'Role para ver os projetos',
-  location: 'Brasil', // [EDITAR]
-  email: 'voce@exemplo.com', // [EDITAR]
+  location: 'Ceará, Brasil',
+  email: 'wesleymsqt@alu.ufc.br',
   // Texto curto que aparece na tela do computador retrô do hero
-  terminal: ['> ola, mundo', '> carregando portfolio...', '> 100% OK', '> role para baixo_'],
+  terminal: ['> ola, sou o Wesley', '> eng. computacao @UFC', '> mestrando em dados', '> role para baixo_'],
   about: [
-    // [EDITAR] Um parágrafo por item
-    'Sou desenvolvedor e gosto de construir interfaces que parecem vivas: animações, WebGL e detalhes que fazem a pessoa parar e explorar.',
-    'Aqui vai um resumo da sua trajetória, o que você estuda agora e o tipo de projeto que quer fazer a seguir.',
+    'Sou Engenheiro de Computação pela UFC e hoje faço mestrado em Engenharia Elétrica e de Computação, com pesquisa em Ciência de Dados.',
+    'Construo plataformas web full stack (Next.js, Laravel, APIs REST, Docker) e ferramentas movidas a LLMs locais.',
+    'Agora estou desenvolvendo o SARA, um conjunto de ferramentas que automatiza revisões sistemáticas da literatura com LLMs locais (Ollama) e OCR local. Tenho trabalho publicado na Revista Brasileira de Informática na Educação (RBIE, 2026).',
   ],
-  skills: ['JavaScript', 'TypeScript', 'React', 'three.js', 'GLSL', 'Node.js'], // [EDITAR]
+  skills: [
+    'JavaScript',
+    'TypeScript',
+    'React',
+    'Next.js',
+    'React Native',
+    'three.js',
+    'Node.js',
+    'Laravel',
+    'PHP',
+    'Java',
+    'C',
+    'Python',
+    'Ollama',
+    'PostgreSQL',
+    'MySQL',
+    'Docker',
+    'Git',
+  ],
   socials: [
     { label: 'GitHub', url: 'https://github.com/wesleymsqt' },
-    { label: 'LinkedIn', url: '#' }, // [EDITAR]
-    { label: 'Instagram', url: '#' }, // [EDITAR]
+    { label: 'LinkedIn', url: 'https://www.linkedin.com/in/wesleymsqt' },
+    { label: 'Lattes', url: 'https://lattes.cnpq.br/4872224612084655' },
   ],
 }
 
@@ -30,52 +48,56 @@ export const profile = {
 // image: arquivo dentro de public/ (ex.: 'projects/meu-app.jpg', proporção ~16:10).
 // Sem image, o site gera um cartaz automático com o título e a cor.
 export const projects = [
+  // janelAI — editais de pós, bolsas e seleções garimpados com IA
   {
-    title: 'Projeto Um', // [EDITAR]
+    title: 'janelAI',
     year: '2026',
-    tags: ['Web', 'three.js'],
-    url: 'https://github.com/wesleymsqt',
-    image: null,
-    color: '#d9480f',
+    tags: ['Web', 'JavaScript', 'IA', 'Google Sheets'],
+    url: 'https://wesleymsqt.github.io/project-janelAI/',
+    image: 'projects/janelai.jpg',
+    color: '#2f6b3a',
   },
+  // The Blog — blog com painel admin em Next.js
   {
-    title: 'Projeto Dois',
+    title: 'The Blog',
     year: '2026',
-    tags: ['App', 'React'],
-    url: '#',
-    image: null,
-    color: '#1971c2',
+    tags: ['Full stack', 'Next.js', 'TypeScript', 'Drizzle'],
+    url: 'https://github.com/wesleymsqt/project-blog',
+    image: 'projects/the-blog.jpg',
+    color: '#1e293b',
   },
+  // Capacita FullStack — https://github.com/wesleymsqt/capacita-FullStack
   {
-    title: 'Projeto Três',
+    title: 'Miyabi Sushi',
     year: '2025',
-    tags: ['API', 'Node.js'],
-    url: '#',
-    image: null,
-    color: '#2b8a3e',
+    tags: ['Full stack', 'React', 'Express', 'Prisma'],
+    url: 'https://github.com/wesleymsqt/capacita-FullStack/tree/main/sushi-restaurant-js',
+    image: 'projects/sushi-restaurant.jpg',
+    color: '#c92a2a',
   },
   {
-    title: 'Projeto Quatro',
+    title: 'Café do Amanhã',
     year: '2025',
-    tags: ['Design', 'UI'],
-    url: '#',
-    image: null,
-    color: '#e8b93c',
+    tags: ['Front-end', 'React', 'Bootstrap'],
+    url: 'https://github.com/wesleymsqt/capacita-FullStack/tree/main/coffee-code-js',
+    image: 'projects/cafe-do-amanha.jpg',
+    color: '#4a86e8',
+  },
+  // my-projects — https://github.com/wesleymsqt/my-projects
+  {
+    title: 'SmartVolt',
+    year: '2026',
+    tags: ['Mobile', 'React Native', 'Expo', 'TypeScript'],
+    url: 'https://github.com/wesleymsqt/my-projects/tree/main/projects-mobile/app-smartVolt',
+    image: 'projects/smartvolt.jpg',
+    color: '#4f7a5a',
   },
   {
-    title: 'Projeto Cinco',
-    year: '2024',
-    tags: ['Shader', 'GLSL'],
-    url: '#',
-    image: null,
-    color: '#9c36b5',
-  },
-  {
-    title: 'Projeto Seis',
-    year: '2024',
-    tags: ['Jogo', 'Canvas'],
-    url: '#',
-    image: null,
-    color: '#0c8599',
+    title: 'Chronos Pomodoro',
+    year: '2025',
+    tags: ['Front-end', 'React', 'TypeScript', 'Vite'],
+    url: 'https://github.com/wesleymsqt/my-projects/tree/main/ecosystem-JS/react/pomodoro-react',
+    image: 'projects/chronos-pomodoro.jpg',
+    color: '#10a372',
   },
 ]
