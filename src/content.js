@@ -83,4 +83,21 @@ export const projects = [
     image: 'projects/cafe-do-amanha.jpg',
     color: '#4a86e8',
   },
+  // my-projects — https://github.com/wesleymsqt/my-projects
+  {
+    title: 'SmartVolt',
+    year: '2026',
+    tags: ['Mobile', 'React Native', 'Expo', 'TypeScript'],
+    url: 'https://github.com/wesleymsqt/my-projects/tree/main/projects-mobile/app-smartVolt',
+    image: 'projects/smartvolt.jpg',
+    color: '#4f7a5a',
+  },
+  {
+    title: 'Chronos Pomodoro',
+    year: '2025',
+    tags: ['Front-end', 'React', 'TypeScript', 'Vite'],
+    url: 'https://github.com/wesleymsqt/my-projects/tree/main/ecosystem-JS/react/pomodoro-react',
+    image: 'projects/chronos-pomodoro.jpg',
+    color: '#10a372',
+  },
 ]
