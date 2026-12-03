@@ -16,7 +16,7 @@ export const profile = {
   about: [
     'Sou graduado em Engenharia de Computação pela Universidade Federal do Ceará (UFC) e atualmente curso mestrado em Engenharia Elétrica e de Computação.',
     'Atuo no desenvolvimento de plataformas web full stack e de soluções baseadas em inteligência artificial, aplicadas à pesquisa, à automação de processos e à análise de dados.',
-    'Possuo produção acadêmica em artigos científicos nacionais e internacionais, com foco em Computação e Informática na Educação. Desenvolvo ferramentas para apoiar revisões sistemáticas da literatura, integrando modelos de linguagem, OCR e processamento local de dados.',
+    'Possuo produção acadêmica em artigos científicos nacionais e internacionais, com foco em Computação e Informática na Educação. Desenvolvo ferramentas para apoiar diferentes públicos, como pesquisadores e engenheiros, na organização e análise de informações, integrando modelos de linguagem, OCR e processamento de dados.',
   ],
   skills: [
     'JavaScript',
