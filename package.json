@@ -1,5 +1,5 @@
 {
-  "name": "my-page",
+  "name": "my-portfolio",
   "version": "0.1.0",
   "description": "Portfólio pessoal com cenas three.js guiadas por scroll",
   "scripts": {
@@ -9,12 +9,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/wesleymsqt/my-page.git"
+    "url": "git+https://github.com/wesleymsqt/my-portfolio.git"
   },
   "bugs": {
-    "url": "https://github.com/wesleymsqt/my-page/issues"
+    "url": "https://github.com/wesleymsqt/my-portfolio/issues"
   },
-  "homepage": "https://github.com/wesleymsqt/my-page#readme",
+  "homepage": "https://github.com/wesleymsqt/my-portfolio#readme",
   "dependencies": {
     "gsap": "^3.12.5",
     "three": "^0.170.0"

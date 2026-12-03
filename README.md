@@ -1,4 +1,4 @@
-# my-page
+# my-portfolio
 
 Portfólio pessoal com cenas WebGL guiadas por scroll, num visual retrô anos 80:
 fundo de fumaça em shader, um computador retrô em 3D, um carrossel curvo de
@@ -47,5 +47,5 @@ habilidades e a lista de projetos. Itens marcados com `[EDITAR]` são placeholde
 
 - **GitHub Pages**: o workflow em `.github/workflows/deploy.yml` publica a cada
   push na `main`. Ative em *Settings → Pages → Source: GitHub Actions*.
-  O site fica em `https://wesleymsqt.github.io/my-page/`.
+  O site fica em `https://wesleymsqt.github.io/my-portfolio/`.
 - **Vercel/Netlify**: importe o repositório; build `npm run build`, saída `dist`.
