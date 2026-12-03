@@ -14,9 +14,9 @@ export const profile = {
   // Texto curto que aparece na tela do computador retrô do hero
   terminal: ['> ola, sou o Wesley', '> eng. computacao @UFC', '> mestrando em dados', '> role para baixo_'],
   about: [
-    'Sou Engenheiro de Computação pela UFC e hoje faço mestrado em Engenharia Elétrica e de Computação, com pesquisa em Ciência de Dados.',
-    'Construo plataformas web full stack (Next.js, Laravel, APIs REST, Docker) e ferramentas movidas a LLMs locais.',
-    'Agora estou desenvolvendo o SARA, um conjunto de ferramentas que automatiza revisões sistemáticas da literatura com LLMs locais (Ollama) e OCR local. Tenho trabalho publicado na Revista Brasileira de Informática na Educação (RBIE, 2026).',
+    'Sou graduado em Engenharia de Computação pela Universidade Federal do Ceará (UFC) e atualmente curso mestrado em Engenharia Elétrica e de Computação.',
+    'Atuo no desenvolvimento de plataformas web full stack e de soluções baseadas em inteligência artificial, aplicadas à pesquisa, à automação de processos e à análise de dados.',
+    'Possuo produção acadêmica em artigos científicos nacionais e internacionais, com foco em Computação e Informática na Educação. Desenvolvo ferramentas para apoiar revisões sistemáticas da literatura, integrando modelos de linguagem, OCR e processamento local de dados.',
   ],
   skills: [
     'JavaScript',
