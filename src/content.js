@@ -49,6 +49,16 @@ export const profile = {
 // Sem image, o site gera um cartaz automático com o título e a cor.
 // repo (opcional): link do código, mostrado ao lado de "Ver projeto".
 export const projects = [
+  // Landing page 3D de escritório de advocacia — https://github.com/wesleymsqt/landing-advocacia
+  {
+    title: 'Advocacia 3D',
+    year: '2026',
+    tags: ['Landing page', 'three.js', 'GSAP', 'Lenis'],
+    url: 'https://wesleymsqt.github.io/landing-advocacia/',
+    repo: 'https://github.com/wesleymsqt/landing-advocacia',
+    image: 'projects/advocacia.jpg',
+    color: '#0a1224',
+  },
   // Landing page 3D de energia solar — https://github.com/wesleymsqt/landing-energia-solar
   {
     title: 'Energia Solar 3D',
