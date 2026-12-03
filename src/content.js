@@ -6,7 +6,7 @@
 export const profile = {
   name: 'Wesley Mesquita',
   handle: 'wesleymsqt',
-  role: 'Engenheiro de Computação · Mestrando em Ciência de Dados',
+  role: 'Engenheiro de Computação · Mestrando em Engenharia Elétrica e de Computação',
   heroTitle: ['Código, pixels', 'e um pouco de', 'nostalgia.'],
   heroHint: 'Role para ver os projetos',
   location: 'Ceará, Brasil',
