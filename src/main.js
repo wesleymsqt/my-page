@@ -102,7 +102,8 @@ function setupWork() {
     swapTimer = setTimeout(() => {
       titleEl.textContent = p.title
       const link = p.url && p.url !== '#' ? ` · <a href="${encodeURI(p.url)}" target="_blank" rel="noopener">Ver projeto ↗</a>` : ''
-      metaEl.innerHTML = `${escape([p.year, ...(p.tags || [])].join(' · '))}${link}`
+      const repo = p.repo ? ` · <a href="${encodeURI(p.repo)}" target="_blank" rel="noopener">Código ↗</a>` : ''
+      metaEl.innerHTML = `${escape([p.year, ...(p.tags || [])].join(' · '))}${link}${repo}`
       titleEl.classList.remove('is-swapping')
     }, 180)
   }

@@ -47,7 +47,18 @@ export const profile = {
 // Cada projeto vira um quadro no carrossel de filme.
 // image: arquivo dentro de public/ (ex.: 'projects/meu-app.jpg', proporção ~16:10).
 // Sem image, o site gera um cartaz automático com o título e a cor.
+// repo (opcional): link do código, mostrado ao lado de "Ver projeto".
 export const projects = [
+  // Landing page 3D de energia solar — https://github.com/wesleymsqt/threejs-landing-pages
+  {
+    title: 'Energia Solar 3D',
+    year: '2026',
+    tags: ['Landing page', 'three.js', 'GSAP', 'Lenis'],
+    url: 'https://wesleymsqt.github.io/threejs-landing-pages/energia-solar/',
+    repo: 'https://github.com/wesleymsqt/threejs-landing-pages/tree/main/energia-solar',
+    image: 'projects/energia-solar.jpg',
+    color: '#131c30',
+  },
   // janelAI — editais de pós, bolsas e seleções garimpados com IA
   {
     title: 'janelAI',
