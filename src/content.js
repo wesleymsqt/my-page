@@ -113,12 +113,4 @@ export const projects = [
     image: 'projects/smartvolt.jpg',
     color: '#4f7a5a',
   },
-  {
-    title: 'Chronos Pomodoro',
-    year: '2025',
-    tags: ['Front-end', 'React', 'TypeScript', 'Vite'],
-    url: 'https://github.com/wesleymsqt/my-projects/tree/main/ecosystem-JS/react/pomodoro-react',
-    image: 'projects/chronos-pomodoro.jpg',
-    color: '#10a372',
-  },
 ]
