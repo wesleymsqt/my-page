@@ -111,7 +111,30 @@ function setupWork() {
     const { createCarousel } = await import('./scenes/carousel.js')
     carousel = createCarousel($('.work__canvas'), { projects, section, onChange })
     return carousel
-  }, '600px')
+  }, '250% 0px')
+}
+
+// ── Saída do hero: o conteúdo some e a cena escurece conforme rola,
+// assim a passagem para o carrossel é gradual (e o texto não fica por baixo da nav).
+function setupHeroExit() {
+  const hero = $('.hero')
+  let queued = false
+  const update = () => {
+    queued = false
+    const p = Math.min(Math.max(window.scrollY / Math.max(hero.offsetHeight, 1), 0), 1)
+    hero.style.setProperty('--out', p.toFixed(3))
+  }
+  window.addEventListener(
+    'scroll',
+    () => {
+      if (!queued) {
+        queued = true
+        requestAnimationFrame(update)
+      }
+    },
+    { passive: true },
+  )
+  update()
 }
 
 // Fica aqui (e não em lib/gl.js) para o three.js não entrar no bundle inicial.
@@ -126,6 +149,7 @@ function hasWebGL() {
 
 fillContent()
 makeGrain()
+setupHeroExit()
 
 if (hasWebGL()) {
   // O hero carrega já; carrossel e contato só quando estiverem perto.

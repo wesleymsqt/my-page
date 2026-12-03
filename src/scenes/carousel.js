@@ -60,9 +60,13 @@ export function createCarousel(canvas, { projects, section, onChange }) {
   let activeIndex = -1
   let enter = 0
 
+  // Os primeiros ~35% de uma tela de scroll seguram o 1º quadro parado,
+  // para a entrada não "pular" direto para o meio do carrossel (no celular
+  // um único swipe percorre mais de uma tela).
   function scrollRange() {
-    const top = section.offsetTop
-    const range = section.offsetHeight - window.innerHeight
+    const lead = window.innerHeight * 0.35
+    const top = section.offsetTop + lead
+    const range = section.offsetHeight - window.innerHeight - lead
     return { top, range, perCard: range / Math.max(n - 1, 1) }
   }
 
@@ -73,6 +77,7 @@ export function createCarousel(canvas, { projects, section, onChange }) {
     // entrada: a fita "chega" girando enquanto a seção sobe na tela
     const rect = section.getBoundingClientRect()
     enter = THREE.MathUtils.clamp(1 - rect.top / window.innerHeight, 0, 1)
+    section.style.setProperty('--enter', enter.toFixed(3))
   }
 
   function goTo(i) {
