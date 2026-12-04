@@ -49,6 +49,16 @@ export const profile = {
 // Sem image, o site gera um cartaz automático com o título e a cor.
 // repo (opcional): link do código, mostrado ao lado de "Ver projeto".
 export const projects = [
+  // Landing page 3D do Prof. Rhuan Nunes — https://github.com/wesleymsqt/landing-prof-rhuan
+  {
+    title: 'Prof. Rhuan Nunes',
+    year: '2026',
+    tags: ['Landing page', 'three.js', 'GSAP', 'Lenis'],
+    url: 'https://wesleymsqt.github.io/landing-prof-rhuan/',
+    repo: 'https://github.com/wesleymsqt/landing-prof-rhuan',
+    image: 'projects/prof-rhuan.jpg',
+    color: '#2448d8',
+  },
   // Landing page 3D da Matriz Engenharia — https://github.com/wesleymsqt/landing-matriz-engenharia
   {
     title: 'Matriz Engenharia',
