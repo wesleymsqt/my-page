@@ -49,6 +49,16 @@ export const profile = {
 // Sem image, o site gera um cartaz automático com o título e a cor.
 // repo (opcional): link do código, mostrado ao lado de "Ver projeto".
 export const projects = [
+  // Landing page 3D da Matriz Engenharia — https://github.com/wesleymsqt/landing-matriz-engenharia
+  {
+    title: 'Matriz Engenharia',
+    year: '2026',
+    tags: ['Landing page', 'three.js', 'GSAP', 'Lenis'],
+    url: 'https://wesleymsqt.github.io/landing-matriz-engenharia/',
+    repo: 'https://github.com/wesleymsqt/landing-matriz-engenharia',
+    image: 'projects/matriz-engenharia.jpg',
+    color: '#9b0008',
+  },
   // Landing page 3D da Floricultura Ouro Verde — https://github.com/wesleymsqt/landing-floricultura
   {
     title: 'Floricultura Ouro Verde',
