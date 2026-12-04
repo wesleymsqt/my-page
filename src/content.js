@@ -49,6 +49,16 @@ export const profile = {
 // Sem image, o site gera um cartaz automático com o título e a cor.
 // repo (opcional): link do código, mostrado ao lado de "Ver projeto".
 export const projects = [
+  // Landing page 3D da Floricultura Ouro Verde — https://github.com/wesleymsqt/landing-floricultura
+  {
+    title: 'Floricultura Ouro Verde',
+    year: '2026',
+    tags: ['Landing page', 'three.js', 'GSAP', 'Lenis'],
+    url: 'https://wesleymsqt.github.io/landing-floricultura/',
+    repo: 'https://github.com/wesleymsqt/landing-floricultura',
+    image: 'projects/floricultura.jpg',
+    color: '#a3102a',
+  },
   // Landing page 3D de escritório de advocacia — https://github.com/wesleymsqt/landing-advocacia
   {
     title: 'Advocacia 3D',
