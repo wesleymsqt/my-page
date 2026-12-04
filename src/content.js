@@ -57,7 +57,7 @@ export const projects = [
     url: 'https://wesleymsqt.github.io/landing-prof-rhuan/',
     repo: 'https://github.com/wesleymsqt/landing-prof-rhuan',
     image: 'projects/prof-rhuan.jpg',
-    color: '#2448d8',
+    color: '#5b34e6',
   },
   // Landing page 3D da Matriz Engenharia — https://github.com/wesleymsqt/landing-matriz-engenharia
   {
