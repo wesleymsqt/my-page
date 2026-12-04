@@ -79,12 +79,13 @@ export const projects = [
     image: 'projects/energia-solar.jpg',
     color: '#131c30',
   },
-  // janelAI — editais de pós, bolsas e seleções garimpados com IA
+  // janelAI — editais de pós, bolsas e seleções garimpados com IA — https://github.com/wesleymsqt/project-janelAI
   {
     title: 'janelAI',
     year: '2026',
-    tags: ['Web', 'JavaScript', 'IA', 'Google Sheets'],
+    tags: ['Web', 'three.js', 'IA', 'GitHub Actions'],
     url: 'https://wesleymsqt.github.io/project-janelAI/',
+    repo: 'https://github.com/wesleymsqt/project-janelAI',
     image: 'projects/janelai.jpg',
     color: '#2f6b3a',
   },
